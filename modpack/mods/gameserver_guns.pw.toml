@@ -1,8 +1,8 @@
 name = "게임 서버 총"
-filename = "gameserver_guns-e585a9aea99b.jar"
+filename = "gameserver_guns-5b8dcf07d240.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_guns-e585a9aea99b.jar"
+url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_guns-5b8dcf07d240.jar"
 hash-format = "sha256"
-hash = "e585a9aea99b63c56ff492c478c5a99b69bfc025bcd15ceb2cc400ec86b10144"
+hash = "5b8dcf07d240704a68c7b4c98a9f8d2ca58756467c461a691221b33bcfe46f86"
