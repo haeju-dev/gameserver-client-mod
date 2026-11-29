@@ -16,7 +16,7 @@ metafile = true
 
 [[files]]
 file = "mods/gameserver_base.pw.toml"
-hash = "fb7f8a25a9042571f2c143fbd8dae00ed38a7026d49787be7b5aa61ecec76b16"
+hash = "2547e050ba6124b58ba9f2e0247d46bd13b319a08777a2f3b42f703d0769584b"
 metafile = true
 
 [[files]]
@@ -26,7 +26,7 @@ metafile = true
 
 [[files]]
 file = "mods/gameserver_guns.pw.toml"
-hash = "3e03d1e4751bfd6552b8f44e8bedcf4af4f0e89847c2c159be69f285eba54952"
+hash = "4174a43a0c4b24f3f3aa9dfc366a470372eef75b0efb891fd8a5a529b110db2c"
 metafile = true
 
 [[files]]
