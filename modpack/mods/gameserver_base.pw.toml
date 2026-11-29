@@ -1,8 +1,8 @@
 name = "게임 서버 기본"
-filename = "gameserver_base-5d3568c43211.jar"
+filename = "gameserver_base-f435406375f1.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_base-5d3568c43211.jar"
+url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_base-f435406375f1.jar"
 hash-format = "sha256"
-hash = "5d3568c43211e8f669315ece6aa76027756d4cfae1025418c0d616c74d2d423f"
+hash = "f435406375f1863d5975861d35cd6056356a766a1eb501a1510ba1100a68e752"

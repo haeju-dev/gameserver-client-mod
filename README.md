@@ -67,8 +67,13 @@
 - 그래도 안 되면 화면을 사진으로 찍어 관리자에게 보냅니다. 설치 창이면 그 창을, 게임 문제면 Prism Launcher의 로그 화면을 찍습니다.
 - 설치 파일을 쓰지 않고 직접 설치하는 방법도 있습니다. https://github.com/haeju-dev/gameserver-client-mod/blob/main/modpack/README.md
 
+## 새 기능을 바랄 때
+
+새로 만들어 넣었으면 하는 기능이 있으면 `요청_양식.md`를 채워 관리자에게 보냅니다. https://github.com/haeju-dev/gameserver-client-mod/blob/main/요청_양식.md
+
 ## 이 저장소에 있는 것
 
 - `modpack/`: 게임 서버 모드팩입니다. 설치한 인스턴스가 게임을 켤 때마다 여기서 새 버전을 받습니다. 직접 설치하는 방법은 `modpack/README.md`에 있습니다.
 - Releases의 `installer-v1`: 위 설치 파일과 인스턴스 zip입니다.
 - `fire-mod.md`: 예전 Paper 서버에서 쓰던 연사 모드 안내입니다.
+- `요청_양식.md`: 새 기능 개발을 바랄 때 채워 보내는 양식입니다.
