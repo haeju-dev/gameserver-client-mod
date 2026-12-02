@@ -1,8 +1,8 @@
 name = "게임 서버 장치"
-filename = "gameserver_devices-844fd52cadcd.jar"
+filename = "gameserver_devices-88a966b717af.jar"
 side = "both"
 
 [download]
-url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_devices-844fd52cadcd.jar"
+url = "https://raw.githubusercontent.com/haeju-dev/gameserver-client-mod/main/modpack/jars/gameserver_devices-88a966b717af.jar"
 hash-format = "sha256"
-hash = "844fd52cadcdf03575374e84631585bffacf609fe72d93ca1043c0b120706cfe"
+hash = "88a966b717aff30a893d2d8d77223fc0097946c897bc78844e1bbb4b554355b9"

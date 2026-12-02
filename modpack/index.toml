@@ -21,7 +21,7 @@ metafile = true
 
 [[files]]
 file = "mods/gameserver_devices.pw.toml"
-hash = "62932aa64e118f734a990a3285edd04c8f63ad44f69ea97c5f7a16acf7f7bf8c"
+hash = "14f0015681fa9a39bd359468b9f5a89a941438b0da7ac116ab04c85aee9f1959"
 metafile = true
 
 [[files]]
